@@ -12,9 +12,13 @@ pub fn main(init: std.process.Init) !void {
 }
 
 fn answer1(allocator: std.mem.Allocator, input: []const u8) !u64 {
+    _ = allocator;
+    _ = input;
     return 0;
 }
 
 fn answer2(allocator: std.mem.Allocator, input: []const u8) !u64 {
+    _ = allocator;
+    _ = input;
     return 0;
 }
